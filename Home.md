@@ -12,10 +12,11 @@ List of Topics
   - [WhySlax](https://github.com/Juniper/libslax/wiki/WhySlax)
   - [SlaxVersusSlax](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
 
-- Mechanics
-  - [DynamicExtensionLibraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
-
 - Features
   - [CrypotWithEXSLT](https://github.com/Juniper/libslax/wiki/CrypotWithEXSLT)
   - [ImmutableVariables](https://github.com/Juniper/libslax/wiki/ImmutableVariables)
   - [TernaryOperator](https://github.com/Juniper/libslax/wiki/TernaryOperator)
+
+- Internal Mechanics
+  - [DynamicExtensionLibraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
+
