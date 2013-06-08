@@ -13,7 +13,7 @@ List of Topics
   - [SlaxVersusSlax](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
 
 - Mechanics
-  - [DynamicExtensionLibrar](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibrar)
+  - [DynamicExtensionLibraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
 
 - Features
   - [CrypotWithEXSLT](https://github.com/Juniper/libslax/wiki/CrypotWithEXSLT)
