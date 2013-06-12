@@ -117,3 +117,6 @@ is available, along with
 A [discussion group](mailto:libslax@googlegroups.com)
 and [archive](http://groups.google.com/group/libslax)
 are available.
+
+See also the
+[List of Wiki Topics](https://github.com/Juniper/libslax/wiki/List)).
