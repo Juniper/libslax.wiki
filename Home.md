@@ -96,7 +96,29 @@ simpler and more readable.  With SLAX, we were able to give them that,
 and are now happy to be able to share this as an open-source project.
 
 libslax is written in C, and is built on top of Daniel Veillard's most
-excellent libxml2 and libxslt libraries.
+excellent libxml2 and libxslt libraries (for which I give massive
+thanks!!)  libslax is implemented as an alternate parser on top of
+libxml2 and libxslt, using the xsltSetLoaderFunc() hook.  The library
+must be explicitly enabled using the slaxEnable() call.
+
+libslax includes the "slaxproc" command, which is used to run scripts,
+as well as convert between SLAX and XSLT.
+
+## Building libslax
+
+To build libslax from the git repo:
+
+    git clone https://github.com/Juniper/libslax.git
+    cd libslax
+    mkdir build
+    autoreconf --install
+    cd build
+    ../configure
+
+We use "build" to keep object files and generated files away from the
+source tree.
+
+(FYI: we're using autoreconf version 2.69)
 
 ## Links
 
