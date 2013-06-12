@@ -13,12 +13,12 @@ enjoyed since the birth of "C".
 
 SLAX allows you to:
 
-- Use if/then/else instead of {{{<xsl:choose>}}} and {{{<xsl:if>}}} elements
+- Use if/then/else instead of `<xsl:choose>` and `<xsl:if>` elements
 - Put test expressions in parentheses
 - Use "==" to test equality (to avoid building dangerous habits)
 - Use curly braces to show containment instead of closing tags
 - Perform concatenation using the underscore operator
-- Write text strings using quotes instead of the {{{<xsl:text>}}} element
+- Write text strings using quotes instead of the `<xsl:text>` element
 - Simplify invoking named templates with a syntax resembling a function call
 - Simplify defining named template with a syntax resembling a function
 definition
@@ -119,4 +119,4 @@ and [archive](http://groups.google.com/group/libslax)
 are available.
 
 See also the
-[List of Wiki Topics](https://github.com/Juniper/libslax/wiki/List)).
+[List of Wiki Topics](https://github.com/Juniper/libslax/wiki/List).
