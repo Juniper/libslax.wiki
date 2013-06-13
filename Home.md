@@ -71,7 +71,7 @@ two formats.
 
 Complete documentation for the SLAX language is available at:
 
-  http://libslax.googlecode.com/files/slax-manual-0.11.10.html
+    http://juniper.github.io/libslax/slax-manual.html
 
 libslax includes the "slaxproc" utility, which can be used to run
 scripts and to convert between XSLT and SLAX.  "slaxproc" also
@@ -126,7 +126,7 @@ The [TODO page](https://raw.github.com/Juniper/libslax/master/TODO)
 lists remaining work.
 
 The SLAX documentation is available in either
-[HTML](http://libslax.googlecode.com/files/slax-manual-0.11.10.html)
+[HTML](http://juniper.github.io/libslax/slax-manual.html)
 or
 [text](https://raw.github.com/Juniper/libslax/master/doc/slax.txt)
 formats.
