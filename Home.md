@@ -110,15 +110,15 @@ To build libslax from the git repo:
 
     git clone https://github.com/Juniper/libslax.git
     cd libslax
-    mkdir build
-    autoreconf --install
+    sh ./bin/setup.sh
     cd build
     ../configure
+    make
+    make test
+    make install
 
 We use "build" to keep object files and generated files away from the
-source tree.
-
-(FYI: we're using autoreconf version 2.69)
+source tree.  We're using autoreconf version 2.69.
 
 ## Links
 
