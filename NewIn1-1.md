@@ -167,6 +167,8 @@ Functions use the
 [EXSLT](exslt.org)
 [function package](http://exslt.org/func/).
 
+[See the docs](http://juniper.github.io/libslax/slax-manual.html#function)
+
 - result
 
 The `result` statement defines the result value for a function.
