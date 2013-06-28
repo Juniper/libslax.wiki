@@ -4,11 +4,11 @@
 
 SLAX-1.1 includes complete support for all XSLT elements.
 
-- apply-imports
+#### apply-imports
 
 The `apply-imports` statement applies any templates imported from other files.
 
-- attribute
+#### attribute
 
 The `attribute` statement creates an attribute, giving the name and
 value for the attribute.  This is used when the attribute name is not
@@ -20,11 +20,11 @@ static.
         }
     }
 
-- attribute-set
+#### attribute-set
 
 The `attribute-set` statement defines a set of attributes.
 
-- copy-node
+#### copy-node
 
 The `copy-node` statement copies a node, while allowing additional
 content to be supplied.
@@ -33,12 +33,12 @@ content to be supplied.
         <new> "content";
     }
 
-- decimal-format
+#### decimal-format
 
 The `decimal-format` statement defines details about the formatting of
 numbers. 
 
-- element
+#### element
 
 The `element` statement creates an element, giving a name and contents
 for that element.  This is used when the element name is not static.
@@ -47,54 +47,54 @@ for that element.  This is used when the element name is not static.
         expr "content";
     }
 
-- fallback
+#### fallback
 
 The `fallback` statement is used when an extension element or function
 is not available.
 
-- key
+#### key
 
 The `key` statement defines a key.
 
-- message
+#### message
 
 The `message` statement generates an output message.
 
     message "testing " _ this;
 
-- number
+#### number
 
 The `number` statement emits a number.
 
-- output-method
+#### output-method
 
 The `output-method` statement declares the output method to use when
 generating the results of the transformation.
 
-- preserve-space
+#### preserve-space
 
 The `preserve-space` statement defines elements for which internal
 whitespace is to be preserved.
 
-- sort
+#### sort
 
 The `sort` statement defines the order in which the `for-each` or
 `apply-templates` statements visit a set of nodes.
 
-- strip-space
+#### strip-space
 
 The `strip-space` statement defines elements for which internal
 whitespace is to be removed.
 
-- terminate
+#### terminate
 
 The `terminate` statement terminates a script, giving a message.
 
-- uexpr
+#### uexpr
 
 The `uexpr` statement emits a values which is not escaped.
 
-- use-attribute-sets
+#### use-attribute-sets
 
 The `use-attribute-sets` statement uses the set of attributes defined
 by an `attribute-set` statement.
@@ -107,25 +107,25 @@ script unportable to other XSLT engines.  See
 [Mutable Variables](https://github.com/Juniper/libslax/wiki/ImmutableVariables)
 for associated issues.
 
-- append
+#### append
 
 The `append` statement appends a value to a mutable variable.
 
     append $mvar += <new> "content";
 
-- mvar
+#### mvar
 
 The `mvar` statement declares a _mutable_ variable.
 
     mvar $mvar;
 
-- set
+#### set
 
 The `set` statement sets the value of a mutable variable.
 
     set $mvar = <my> "content";
 
-- while
+#### while
 
 The `while` statement is a control statement that loops until the text
 expression is false.  Note that this is only possible if the test
@@ -141,7 +141,7 @@ expression contains a mutable variable.
 SLAX-1.1 defines a new set of statements, providing additional
 functionality for SLAX scripts.
 
-- for
+#### for
 
 The `for` statement is a control statement that iterates thru a set of
 values, assigning each to a variable before evaluating a block of statements.
@@ -150,7 +150,7 @@ values, assigning each to a variable before evaluating a block of statements.
         <elt> $i;
     }
 
-- function
+#### function
 
 The `function` statement defines an extension function, usable in
 XPath expressions.
@@ -167,13 +167,13 @@ Functions use the
 [EXSLT](exslt.org)
 [function package](http://exslt.org/func/).
 
-[See the docs](http://juniper.github.io/libslax/slax-manual.html#function)
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#function).
 
-- result
+#### result
 
 The `result` statement defines the result value for a function.
 
-- trace
+#### trace
 
 The `trace` statement allows trace data to be written to the trace
 file.
@@ -189,7 +189,7 @@ file.
 
 ### New SLAX Operators
 
-- Sequences ("...")
+#### Sequences ("...")
 
 The sequence operator ("...") creates a sequence of elements between
 two integer values.  Two values are used, with the "..." operator
@@ -204,7 +204,7 @@ increasing order; otherwise the order is decreasing.
         }
     }
 
-- Node-set Assignment (":=")
+#### Node-set Assignment (":=")
 
 The node-set assignment operator (":=") assigns a node-set while
 avoiding the evils of RTFs.  This allows the assigned value to be
@@ -219,7 +219,7 @@ used directly without the need for the node-set() function.
 
     var $name = $data/*[. == $count];
 
-- Ternary Operator ("?:")
+#### Ternary Operator ("?:")
 
 The ternary operator ("?:") makes a simple inline if/else test, in
 the pattern of C/Perl.  Two formats are supported.  The first format
