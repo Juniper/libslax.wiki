@@ -11,7 +11,7 @@
   - [SlaxVersusSlax](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
 
 - Features
-  - [CrypotWithEXSLT](https://github.com/Juniper/libslax/wiki/CrypotWithEXSLT)
+  - [CryptoWithEXSLT](https://github.com/Juniper/libslax/wiki/CryptoWithEXSLT)
   - [ImmutableVariables](https://github.com/Juniper/libslax/wiki/ImmutableVariables)
   - [TernaryOperator](https://github.com/Juniper/libslax/wiki/TernaryOperator)
 
