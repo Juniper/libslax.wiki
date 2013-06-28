@@ -29,7 +29,7 @@ The following information will be helpful for new SLAX users:
 
 ## Other Useful Links
 
-- The [TODO page](https://raw.github.com/Juniper/libslax/master/TODO.md)
+- The [TODO page](https://github.com/Juniper/libslax/wiki/TODO)
 lists remaining work.
 
 - A
