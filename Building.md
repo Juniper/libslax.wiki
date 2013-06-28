@@ -1,6 +1,6 @@
-# Building libslax
+## Building libslax
 
-## Retrieving the source code
+### Retrieving the source code
 
 You can retrieve the source for libslax in three ways:
 
@@ -11,13 +11,17 @@ to find the most recent libslax release and download it.
 
 After downloading that release, untar it as follows:
 
+```
    tar zxf libslax-RELEASE.tar.gz
    cd libslax-RELEASE
+```
 
 B) Use a specific release from github.  Find the release name, and use
 that release in an URL, like:
 
+```
    https://github.com/Juniper/libslax/archive/RELEASE.tar.gz
+```
 
 After downloading that release, untar it as follows:
 
@@ -28,10 +32,12 @@ C) Use the current build from github.  This will give you the most
 recent source code, which might be less stable than a specific release.
 To build libslax from the git repo:
 
+```
     git clone https://github.com/Juniper/libslax.git
     cd libslax
+```
 
-## Building libslax
+### Building libslax
 
 2) To build libslax, run the following commands:
 
