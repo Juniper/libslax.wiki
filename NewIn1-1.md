@@ -8,6 +8,8 @@ SLAX-1.1 includes complete support for all XSLT elements.
 
 The `apply-imports` statement applies any templates imported from other files.
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#apply-imports).
+
 #### attribute
 
 The `attribute` statement creates an attribute, giving the name and
@@ -20,9 +22,13 @@ static.
         }
     }
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#attribute).
+
 #### attribute-set
 
 The `attribute-set` statement defines a set of attributes.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#attribute-set).
 
 #### copy-node
 
@@ -33,10 +39,14 @@ content to be supplied.
         <new> "content";
     }
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#copy-node).
+
 #### decimal-format
 
 The `decimal-format` statement defines details about the formatting of
 numbers. 
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#decimal-format).
 
 #### element
 
@@ -47,14 +57,20 @@ for that element.  This is used when the element name is not static.
         expr "content";
     }
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#element).
+
 #### fallback
 
 The `fallback` statement is used when an extension element or function
 is not available.
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#fallback).
+
 #### key
 
 The `key` statement defines a key.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#key).
 
 #### message
 
@@ -62,42 +78,60 @@ The `message` statement generates an output message.
 
     message "testing " _ this;
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#message).
+
 #### number
 
 The `number` statement emits a number.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#number).
 
 #### output-method
 
 The `output-method` statement declares the output method to use when
 generating the results of the transformation.
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#output-method).
+
 #### preserve-space
 
 The `preserve-space` statement defines elements for which internal
 whitespace is to be preserved.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#preserve-space).
 
 #### sort
 
 The `sort` statement defines the order in which the `for-each` or
 `apply-templates` statements visit a set of nodes.
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#sort).
+
 #### strip-space
 
 The `strip-space` statement defines elements for which internal
 whitespace is to be removed.
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#strip-space).
+
 #### terminate
 
 The `terminate` statement terminates a script, giving a message.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#termiante).
 
 #### uexpr
 
 The `uexpr` statement emits a values which is not escaped.
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#uexpr).
+
 #### use-attribute-sets
 
 The `use-attribute-sets` statement uses the set of attributes defined
 by an `attribute-set` statement.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#use-attribute-sets).
 
 ### Mutable Variables
 
@@ -113,17 +147,23 @@ The `append` statement appends a value to a mutable variable.
 
     append $mvar += <new> "content";
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#append).
+
 #### mvar
 
 The `mvar` statement declares a _mutable_ variable.
 
     mvar $mvar;
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#mvar).
+
 #### set
 
 The `set` statement sets the value of a mutable variable.
 
     set $mvar = <my> "content";
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#set).
 
 #### while
 
@@ -135,6 +175,7 @@ expression contains a mutable variable.
         /* do more work */
     }
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#while).
 
 ### New SLAX Statements
 
@@ -150,6 +191,8 @@ values, assigning each to a variable before evaluating a block of statements.
         <elt> $i;
     }
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#for).
+
 #### function
 
 The `function` statement defines an extension function, usable in
@@ -164,7 +207,7 @@ XPath expressions.
     }
 
 Functions use the
-[EXSLT](exslt.org)
+[EXSLT](http://exslt.org)
 [function package](http://exslt.org/func/).
 
 Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#function).
@@ -172,6 +215,8 @@ Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#functi
 #### result
 
 The `result` statement defines the result value for a function.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#result).
 
 #### trace
 
@@ -186,6 +231,8 @@ file.
             }
         }
     }
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#trace).
 
 ### New SLAX Operators
 
