@@ -1,4 +1,4 @@
-## Building libslax
+## How to build libslax
 
 ### Retrieving the source code
 
