@@ -38,9 +38,13 @@
 
 - libxml2 bug:
   This line gives a decent error message:
+```
       <xsl:if test="get:bug($x, $in">;
+```
   This line does not:
+```
       <func:result select="get:bug($x, $in">;
+```
   It only says "XPath error : Invalid expression" with no file/line info.
 
 - Nit: should give an error for unterminated string (doesn't seem to work yet)
@@ -51,9 +55,13 @@
   commas, underscores, operators, etc and reindenting the next line
 
 - Bug: "slaxproc -F" turns:
+```
     <sym xml:space="preserve"> " ";
+```
   into:
+```
     <sym xml:space="preserve"> ;
+```
 
 - Feature: --strip-xmlns to remove namespaces completely from
   the input document
