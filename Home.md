@@ -6,6 +6,26 @@
 Welcome to libslax, an open-source implementation of the SLAX
 language.  SLAX is an alternative syntax for XSLT which is tailored
 for readability and familiarity, following the style of C and Perl.
+If you like:
+
+    if ($this == that) {
+        expr the/other;
+    } else {
+        expr "neither";
+    }
+
+more than:
+
+    <xsl:choose>
+      <xsl:when test="$this == that">
+        <xsl:value-of select="the/other"/>
+      </xsl:when>
+      <xsl:otherwise>
+        <xsl:text>neither</xsl:text>
+      </xsl:otherwise>
+    </xsl:choose>
+
+please consider using SLAX.
 
 ## News
 
