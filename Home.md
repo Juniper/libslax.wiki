@@ -17,7 +17,7 @@ If you like:
 more than:
 
     <xsl:choose>
-      <xsl:when test="$this == that">
+      <xsl:when test="$this = that">
         <xsl:value-of select="the/other"/>
       </xsl:when>
       <xsl:otherwise>
