@@ -25,8 +25,10 @@ that release in an URL, like:
 
 After downloading that release, untar it as follows:
 
+```
    tar zxf libslax-RELEASE.tar.gz
    cd libslax-RELEASE
+```
 
 C) Use the current build from github.  This will give you the most
 recent source code, which might be less stable than a specific release.
