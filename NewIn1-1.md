@@ -251,6 +251,8 @@ increasing order; otherwise the order is decreasing.
         }
     }
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#dotdotdot).
+
 #### Node-set Assignment (":=")
 
 The node-set assignment operator (":=") assigns a node-set while
@@ -266,6 +268,8 @@ used directly without the need for the node-set() function.
 
     var $name = $data/*[. == $count];
 
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#colon-equals).
+
 #### Ternary Operator ("?:")
 
 The ternary operator ("?:") makes a simple inline if/else test, in
@@ -276,3 +280,13 @@ the condition is true and the second if it is false.
 
    var $class = (count(items) < 10) ? "small" : "large";
    var $title = data/title ?: "unknown";
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#ternary-operator).
+
+#### Pound-Bang ("#!")
+
+SLAX supports the use of "#!/path/to/slaxproc" as the first
+line of a SLAX script.  This allows scripts to be directly
+executable from the unix shell.
+
+Read more in [the docs](http://juniper.github.io/libslax/slax-manual.html#pound-bang).
