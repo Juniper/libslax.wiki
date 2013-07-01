@@ -1,32 +1,65 @@
 ## How to build libslax
 
+Building libslax invokes four steps: 
+- installation of prerequisite software
+- downloading software
+- building libslax binaries
+- installing libslax
+
+### Prerequisites
+
+libslax, like any complex piece of software, depends on a number of
+other software packages.  On many systems, these packages are already
+installed, but some systems will require manual installation of some
+prerequisites.
+
+#### Prerequisites for Cygwin
+
+- Under category "Devel", install the packages make, gcc, bison, and
+libxml2-devel.
+
+- Under category "GNOME", install the package libxslt-devel.
+
+- Under category "Web" or "Net", install the package libcurl-devel.
+
+#### Prerequisites for Ubuntu
+
+- Install libxml2-dev and libxslt-dev.
+
 ### Retrieving the source code
+
+[Note: for Solaris users, the "tar" command lacks the "-z" flag,
+so you'll need to substitute "gzip -dc `file` | tar xf -" instead of
+"tar -zxf `file`".]
 
 You can retrieve the source for libslax in three ways:
 
-A) Use a pre-built tarball for a specific release.  We use
-dropbox.com to maintain the set of pre-built releases.  Visit
+A) Use a "distfile" for a specific release.  We use
+dropbox.com to maintain the set of distfiles.  Visit
 [the list](https://www.dropbox.com/sh/krw6ddg5sdkf97z/3KoP-2fLaL)
 to find the most recent libslax release and download it.
 
-After downloading that release, untar it as follows:
+After downloading that release's distfile, untar it as follows:
 
 ```
-   tar zxf libslax-RELEASE.tar.gz
+   tar -zxf libslax-RELEASE.tar.gz
    cd libslax-RELEASE
 ```
 
-B) Use a specific release from github.  Find the release name, and use
-that release in an URL, like:
+B) Use a specific release from github.  Find the release name and download
+that release using an URL, like:
 
 ```
    https://github.com/Juniper/libslax/archive/RELEASE.tar.gz
 ```
 
+Note that the downloaded file will be named "RELEASE.tar.gz"
+(e.g. "0.16.6.tar.gz").
+
 After downloading that release, untar it as follows:
 
 ```
-   tar zxf libslax-RELEASE.tar.gz
+   tar -zxf RELEASE.tar.gz
    cd libslax-RELEASE
 ```
 
@@ -41,14 +74,90 @@ To build libslax from the git repo:
 
 ### Building libslax
 
-2) To build libslax, run the following commands:
+To build libslax, you'll need to setup the build, run the `configure`
+script, run the `make` command, and run the regression tests.
+
+The following is a summary of the commands needed.  These commands are
+explained in detail in the rest of this section.
 
     sh ./bin/setup.sh
     cd build
     ../configure
     make
     make test
-    make install
+    sudo make install
 
-We use "build" to keep object files and generated files away from the
-source tree.  We're using autoreconf version 2.69.
+#### Setting up the build
+
+[If you downloaded a distfile, you can skip this step.]
+
+Run the "setup.sh" script to set up the build.  This script runs the
+"autoreconf" command to generate the `configure` script and other
+generated files.
+
+    sh ./bin/setup.sh
+
+We're using autoreconf version 2.69.
+
+#### Running the `configure` Script
+
+Configure (and autoconf in general) provide a means of building
+software in diverse environments.  Our configure script supports
+a set of options that can be used to adjust to your operating
+environment. Use "configure --help" to view these options.
+
+We use the "build" directory to keep object files and generated files
+away from the source tree.
+
+To run the configure script, change into the `build` directory and
+run the `configure` script:
+
+    % cd build
+    % ../configure
+
+Add any required options to the "../configure" command line.
+
+#### Running the `make` command
+
+Once the `configure` script is run, 
+
+    % make
+
+#### Running the Regression Tests
+
+libslax includes a set of regression tests that can be run to ensure
+the software is working properly.  These test are optional, but will
+help determine if there are any issues running libslax on your
+machine.  To run the regression tests:
+
+    % make test
+
+### Installing libslax
+
+Once build, installing libslax is simple:
+
+    % make install
+
+If you are not the "root" user and are using the `sudo` package, use:
+
+    % sudo make install
+
+Verify the installation by viewing the output of "slaxproc --version":
+
+```
+% slaxproc --version
+libslax version 0.16.6
+Using libxml 20900, libxslt 10128 and libexslt 817
+slaxproc was compiled against libxml 20900, libxslt 10128 and libexslt 817
+libxslt 10128 was compiled against libxml 20900
+libexslt 817 was compiled against libxml 20900
+```
+
+### Additional Information
+
+If you have trouble installing libslax or have an issue that needs
+addressed, please use the
+[libslax mailing list](mailto:libslax@googlegroups.com)
+or open an issue on the
+[libslax github](https://github.com/Juniper/libslax/issues)
+page.
