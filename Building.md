@@ -41,35 +41,35 @@ to find the most recent libslax release and download it.
 
 After downloading that release's distfile, untar it as follows:
 
-```
-   tar -zxf libslax-RELEASE.tar.gz
-   cd libslax-RELEASE
-```
+<pre>
+tar -zxf libslax-RELEASE.tar.gz
+cd libslax-RELEASE
+</pre>
 
 B) Use a specific release from github.  Find the release name and download
 that release using an URL, like:
 
-```
-   https://github.com/Juniper/libslax/archive/RELEASE.tar.gz
-```
+<pre>
+https://github.com/Juniper/libslax/archive/RELEASE.tar.gz
+</pre>
 
 Note that the downloaded file will be named "RELEASE.tar.gz"
 (e.g. "0.16.6.tar.gz").
 
 After downloading that release, untar it as follows:
 
-```
-   tar -zxf RELEASE.tar.gz
-   cd libslax-RELEASE
-```
+<pre>
+tar -zxf RELEASE.tar.gz
+cd libslax-RELEASE
+</pre>
 
 C) Use the current build from github.  This will give you the most
 recent source code, which might be less stable than a specific release.
 To build libslax from the git repo:
 
 <pre>
-    git clone https://github.com/Juniper/libslax.git
-    cd libslax
+git clone https://github.com/Juniper/libslax.git
+cd libslax
 </pre>
 
 ### Building libslax
@@ -80,12 +80,14 @@ script, run the `make` command, and run the regression tests.
 The following is a summary of the commands needed.  These commands are
 explained in detail in the rest of this section.
 
-    sh ./bin/setup.sh
-    cd build
-    ../configure
-    make
-    make test
-    sudo make install
+<pre>
+sh ./bin/setup.sh
+cd build
+../configure
+make
+make test
+sudo make install
+</pre>
 
 #### Setting up the build
 
@@ -95,7 +97,9 @@ Run the "setup.sh" script to set up the build.  This script runs the
 "autoreconf" command to generate the `configure` script and other
 generated files.
 
-    sh ./bin/setup.sh
+<pre>
+sh ./bin/setup.sh
+</pre>
 
 We're using autoreconf version 2.69.
 
@@ -112,8 +116,10 @@ away from the source tree.
 To run the configure script, change into the `build` directory and
 run the `configure` script:
 
-    % cd build
-    % ../configure
+<pre>
+% cd build
+% ../configure
+</pre>
 
 Add any required options to the "../configure" command line.
 
@@ -121,7 +127,9 @@ Add any required options to the "../configure" command line.
 
 Once the `configure` script is run, 
 
-    % make
+<pre>
+% make
+</pre>
 
 #### Running the Regression Tests
 
@@ -130,28 +138,34 @@ the software is working properly.  These test are optional, but will
 help determine if there are any issues running libslax on your
 machine.  To run the regression tests:
 
-    % make test
+<pre>
+% make test
+</pre>
 
 ### Installing libslax
 
 Once build, installing libslax is simple:
 
-    % make install
+<pre>
+% make install
+</pre>
 
 If you are not the "root" user and are using the `sudo` package, use:
 
-    % sudo make install
+<pre>
+% sudo make install
+</pre>
 
 Verify the installation by viewing the output of "slaxproc --version":
 
-```
+<pre>
 % slaxproc --version
 libslax version 0.16.6
 Using libxml 20900, libxslt 10128 and libexslt 817
 slaxproc was compiled against libxml 20900, libxslt 10128 and libexslt 817
 libxslt 10128 was compiled against libxml 20900
 libexslt 817 was compiled against libxml 20900
-```
+</pre>
 
 ### Additional Information
 
