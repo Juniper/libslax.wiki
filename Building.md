@@ -67,10 +67,10 @@ C) Use the current build from github.  This will give you the most
 recent source code, which might be less stable than a specific release.
 To build libslax from the git repo:
 
-```
+<pre>
     git clone https://github.com/Juniper/libslax.git
     cd libslax
-```
+</pre>
 
 ### Building libslax
 
