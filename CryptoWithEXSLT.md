@@ -1,4 +1,4 @@
-# rypto Functions (with EXSLT and libgcrypt)
+# Crypto Functions (with EXSLT and libgcrypt)
 
 libexslt defines a set of crypto functions using the namespace:
 
@@ -9,16 +9,11 @@ for them.
 
 ## Building libxslt with libgcrypt-devel
 
-To have libxslt expose the crypto function, the library "libgcrypt-devel"
-must be present when libxslt is configured. "libgcrypt" alone is
-not sufficient, since it does not have the header files needed for
-libxslt to compile.
+To have libxslt expose the crypto function, the library "libgcrypt-devel" must be present when libxslt is configured. "libgcrypt" alone is not sufficient, since it does not have the header files needed for libxslt to compile.
 
-Under macosx, this library is available in the "Mac Ports" collection
-and can be installed using the command "port install libgcrypt-devel".
+Under macosx, this library is available in the "Mac Ports" collection and can be installed using the command "port install libgcrypt-devel".
 
-Once libgcrypt-devel is installed, run the libxslt ".configure"
-script and rebuild using "make".
+Once libgcrypt-devel is installed, run the libxslt "configure" script and rebuild using "make".
 
 
 ## Functions
