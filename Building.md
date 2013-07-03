@@ -1,7 +1,7 @@
 ## How to build libslax
 
 Building libslax invokes four steps: 
-- installation of prerequisite software
+- installing prerequisite software
 - downloading software
 - building libslax binaries
 - installing libslax
@@ -10,7 +10,7 @@ Building libslax invokes four steps:
 
 libslax, like any complex piece of software, depends on a number of
 other software packages.  On many systems, these packages are already
-installed, but some systems will require manual installation of some
+installed, but some systems require manual installation of some
 prerequisites.
 
 #### Prerequisites for Cygwin
@@ -63,9 +63,9 @@ tar -zxf RELEASE.tar.gz
 cd libslax-RELEASE
 </pre>
 
-C) Use the current build from github.  This will give you the most
-recent source code, which might be less stable than a specific release.
-To build libslax from the git repo:
+C) Use the current build from github.  This gives you the most recent
+source code, which might be less stable than a specific release.  To
+build libslax from the git repo:
 
 <pre>
 git clone https://github.com/Juniper/libslax.git
@@ -74,7 +74,7 @@ cd libslax
 
 ### Building libslax
 
-To build libslax, you'll need to setup the build, run the `configure`
+To build libslax, you'll need to set up the build, run the `configure`
 script, run the `make` command, and run the regression tests.
 
 The following is a summary of the commands needed.  These commands are
@@ -105,7 +105,7 @@ We're using autoreconf version 2.69.
 
 #### Running the `configure` Script
 
-Configure (and autoconf in general) provide a means of building
+Configure (and autoconf in general) provides a means of building
 software in diverse environments.  Our configure script supports
 a set of options that can be used to adjust to your operating
 environment. Use "configure --help" to view these options.
@@ -113,19 +113,32 @@ environment. Use "configure --help" to view these options.
 We use the "build" directory to keep object files and generated files
 away from the source tree.
 
-To run the configure script, change into the `build` directory and
-run the `configure` script:
+To run the configure script, change into the `build` directory, and
+run the `configure` script.  Add any required options to the
+"../configure" command line.
 
 <pre>
 % cd build
 % ../configure
 </pre>
 
-Add any required options to the "../configure" command line.
+By default, libslax installs architecture-independent files, including
+extension library files, in the /usr/local directories. To specify an
+installation prefix other than /usr/local for all installation files,
+include the --prefix=prefix option and specify an alternate
+location. To install just the extension library files in a different,
+user-defined location, include the --with-extensions-dir=dir option
+and specify the location where the extension libraries will live.
+ 
+<pre>
+% cd build
+% ../configure [OPTION]... [VAR=VALUE]...
+</pre>
 
 #### Running the `make` command
 
-Once the `configure` script is run, 
+Once the `configure` script is run, build the images using the `make`
+command:
 
 <pre>
 % make
@@ -144,7 +157,9 @@ machine.  To run the regression tests:
 
 ### Installing libslax
 
-Once build, installing libslax is simple:
+Once the software is built, you'll need to install libslax using the
+"make install" command.  If you are the root user, or the owner of the
+installation directory, simply issue the command:
 
 <pre>
 % make install
