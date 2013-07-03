@@ -1,4 +1,4 @@
-# rypto Functions (with EXSLT and libgcrypt)
+# Crypto Functions (with EXSLT and libgcrypt)
 
 libexslt defines a set of crypto functions using the namespace:
 
