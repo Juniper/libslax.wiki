@@ -3,7 +3,7 @@
 SLAX was originally developed as part of the
 [Juniper Networks' JUNOS Operating System](https://www.juniper.net/us/en/community/junos/script-automation/).
 It is used for on-box scripting to allow
-[users to customize and enhance the CLI](http://junoscriptorium.googlecode.com).
+[users to customize and enhance the CLI](http://github.com/Juniper/junoscriptorium).
 - Configuration data can be restricted by adding rules to the configuration
 checkout process
 - Configuration data can be expanded using macro-like facilities
