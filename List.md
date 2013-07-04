@@ -11,8 +11,8 @@
   - [Embedding SLAX in an Application](https://github.com/Juniper/libslax/wiki/Embeddingj)
 
 - Motivation
-  - [Origins of SLAX](https://github.com/Juniper/libslax/wiki/Originsj)
-  - [Why Do We make SLAX](https://github.com/Juniper/libslax/wiki/WhySlax)
+  - [Origins of SLAX](https://github.com/Juniper/libslax/wiki/Origins)
+  - [Why Did We Make SLAX](https://github.com/Juniper/libslax/wiki/WhySlax)
   - [Slax Versus Slax: naming issues](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
 
 - Features
