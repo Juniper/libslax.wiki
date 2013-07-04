@@ -1,11 +1,17 @@
-# Well....
+## Why Did We Make SLAX?
 
-I have worked with XSLT for over ten years, as part of my work for
-Juniper Networks. Beginning in 2001, we made an XML API for our
-line of routers so that any command that can be issued at the command
-line (CLI) can be issued as an XML RPC and the response received
+### Well....
+
+I have worked with
+[XSLT](http://www.w3.org/TR/xslt)
+for over ten years, as part of my work for
+[Juniper Networks](http://www.juniper.net).
+Beginning in 2001, we made an XML API for our
+line of routers so that any CLI command could also be available
+as an XML RPC, with the response received
 in XML. This work was the foundation for the IETF NETCONF protocol
-(RFC6241) (see also RFC6244).
+([RFC6241](http://tools.ietf.org/html/rfc6241)) (see also
+[RFC6244](http://tools.ietf.org/html/rfc6244)).
 
 Internally, we used this API with XSLT to make our Junoscope network
 management platform, and were happy working with XSLT using multiple
