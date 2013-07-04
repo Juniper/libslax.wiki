@@ -21,6 +21,10 @@ excellent libxml2 and libxslt libraries (for which I give massive
 thanks!!)  libslax is implemented as an alternate parser on top of
 libxml2 and libxslt, using the xsltSetLoaderFunc() hook.  The library
 must be explicitly enabled using the slaxEnable() call.
+See [Embedding](https://github.com/Juniper/libslax/wiki/Embeddingj)
+for more information about embedding the SLAX parser in another program.
 
 libslax includes the "slaxproc" command, which is used to run scripts,
 as well as convert between SLAX and XSLT.
+See [slaxproc](https://github.com/Juniper/libslax/wiki/slaxprocj)
+for information about the slaxproc utility.
