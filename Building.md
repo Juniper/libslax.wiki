@@ -32,12 +32,14 @@ libxml2-devel.
 so you'll need to substitute "gzip -dc `file` | tar xf -" instead of
 "tar -zxf `file`".]
 
-You can retrieve the source for libslax in three ways:
+You can retrieve the source for libslax in two ways:
 
 A) Use a "distfile" for a specific release.  We use
-dropbox.com to maintain the set of distfiles.  Visit
-[the list](https://www.dropbox.com/sh/krw6ddg5sdkf97z/3KoP-2fLaL)
-to find the most recent libslax release and download it.
+github to maintain our releases.  Visit
+[github release page](https://github.com/Juniper/libslax/releases)
+to see the list of releases.  To download the latest, look for the
+release with the green "Latest release" button and the green
+"libslax-RELEASE.tar.gz" button under that section.
 
 After downloading that release's distfile, untar it as follows:
 
@@ -46,24 +48,7 @@ tar -zxf libslax-RELEASE.tar.gz
 cd libslax-RELEASE
 </pre>
 
-B) Use a specific release from github.  Find the release name and download
-that release using an URL, like:
-
-<pre>
-https://github.com/Juniper/libslax/archive/RELEASE.tar.gz
-</pre>
-
-Note that the downloaded file will be named "RELEASE.tar.gz"
-(e.g. "0.16.6.tar.gz").
-
-After downloading that release, untar it as follows:
-
-<pre>
-tar -zxf RELEASE.tar.gz
-cd libslax-RELEASE
-</pre>
-
-C) Use the current build from github.  This gives you the most recent
+B) Use the current build from github.  This gives you the most recent
 source code, which might be less stable than a specific release.  To
 build libslax from the git repo:
 
@@ -81,7 +66,7 @@ The following is a summary of the commands needed.  These commands are
 explained in detail in the rest of this section.
 
 <pre>
-sh ./bin/setup.sh
+sh bin/setup.sh
 cd build
 ../configure
 make
@@ -98,10 +83,10 @@ Run the "setup.sh" script to set up the build.  This script runs the
 generated files.
 
 <pre>
-sh ./bin/setup.sh
+sh bin/setup.sh
 </pre>
 
-We're using autoreconf version 2.69.
+Note: We're are currently using autoreconf version 2.69.
 
 #### Running the `configure` Script
 
