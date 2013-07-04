@@ -1,27 +1,27 @@
 # List of Topics
 
 - Using SLAX
-  - [Introduction](https://github.com/Juniper/libslax/wiki/Intro)
-  - [SLAXExample](https://github.com/Juniper/libslax/wiki/SLAXExample)
-  - [DocPointers](https://github.com/Juniper/libslax/wiki/DocPointers)
-  - [QRCPrintHelp](https://github.com/Juniper/libslax/wiki/QRCPrintHelp)
-  - [EmacsTips](https://github.com/Juniper/libslax/wiki/EmacsTips)
-  - [Building](https://github.com/Juniper/libslax/wiki/Building)
-  - [NewIn1.1](https://github.com/Juniper/libslax/wiki/NewIn1-1)
-  - [Embedding](https://github.com/Juniper/libslax/wiki/Embeddingj)
+  - [Introduction to SLAX](https://github.com/Juniper/libslax/wiki/Intro)
+  - [An Example script: compare SLAX to XSLT](https://github.com/Juniper/libslax/wiki/SLAXExample)
+  - [Pointers to other sources of documentation](https://github.com/Juniper/libslax/wiki/DocPointers)
+  - [Instructions for Printing (and folding) the Quick Reference Card](https://github.com/Juniper/libslax/wiki/QRCPrintHelp)
+  - [Tips for Emacs Users](https://github.com/Juniper/libslax/wiki/EmacsTips)
+  - [Instructions for Building libslax](https://github.com/Juniper/libslax/wiki/Building)
+  - [New Features In SLAX-1.1](https://github.com/Juniper/libslax/wiki/NewIn1-1)
+  - [Embedding SLAX in an Application](https://github.com/Juniper/libslax/wiki/Embeddingj)
 
 - Motivation
-  - [WhySlax](https://github.com/Juniper/libslax/wiki/WhySlax)
-  - [SlaxVersusSlax](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
-  - [Origins](https://github.com/Juniper/libslax/wiki/Originsj)
+  - [Origins of SLAX](https://github.com/Juniper/libslax/wiki/Originsj)
+  - [Why Do We make SLAX](https://github.com/Juniper/libslax/wiki/WhySlax)
+  - [Slax Versus Slax: naming issues](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
 
 - Features
-  - [CryptoWithEXSLT](https://github.com/Juniper/libslax/wiki/CryptoWithEXSLT)
-  - [ImmutableVariables](https://github.com/Juniper/libslax/wiki/ImmutableVariables)
-  - [TernaryOperator](https://github.com/Juniper/libslax/wiki/TernaryOperator)
+  - [Crypto With EXSLT](https://github.com/Juniper/libslax/wiki/CryptoWithEXSLT)
+  - [Immutable Variables](https://github.com/Juniper/libslax/wiki/ImmutableVariables)
+  - [The Ternary Operator](https://github.com/Juniper/libslax/wiki/TernaryOperator)
 
 - libslax Project
-  - [TODO](https://github.com/Juniper/libslax/wiki/TODO)
+  - [The TODO List](https://github.com/Juniper/libslax/wiki/TODO)
 
 - Internal Mechanics
-  - [DynamicExtensionLibraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
+  - [Dynamic Extension Libraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
