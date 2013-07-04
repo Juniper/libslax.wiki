@@ -8,10 +8,12 @@
   - [EmacsTips](https://github.com/Juniper/libslax/wiki/EmacsTips)
   - [Building](https://github.com/Juniper/libslax/wiki/Building)
   - [NewIn1.1](https://github.com/Juniper/libslax/wiki/NewIn1-1)
+  - [Embedding](https://github.com/Juniper/libslax/wiki/Embeddingj)
 
 - Motivation
   - [WhySlax](https://github.com/Juniper/libslax/wiki/WhySlax)
   - [SlaxVersusSlax](https://github.com/Juniper/libslax/wiki/SlaxVersusSlax)
+  - [Origins](https://github.com/Juniper/libslax/wiki/Originsj)
 
 - Features
   - [CryptoWithEXSLT](https://github.com/Juniper/libslax/wiki/CryptoWithEXSLT)
@@ -23,4 +25,3 @@
 
 - Internal Mechanics
   - [DynamicExtensionLibraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
-
