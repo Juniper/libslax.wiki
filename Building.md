@@ -15,16 +15,24 @@ prerequisites.
 
 #### Prerequisites for Cygwin
 
-- Under category "Devel", install the packages make, gcc, bison, and
-libxml2-devel.
+- Under category "Devel", install the packages:
+  - make
+  - gcc
+  - bison
+  - libxml2-devel
 
-- Under category "GNOME", install the package libxslt-devel.
+- Under category "GNOME", install the package:
+  - libxslt-devel
 
-- Under category "Web" or "Net", install the package libcurl-devel.
+- Under category "Web" or "Net", install the package:
+  - libcurl-devel.
 
 #### Prerequisites for Ubuntu
 
-- Install libxml2-dev and libxslt-dev.
+- Install the following packages:
+ - libxml2-dev
+ - libxslt-dev
+ - libcurl-dev
 
 ### Retrieving the source code
 
@@ -56,6 +64,17 @@ build libslax from the git repo:
 git clone https://github.com/Juniper/libslax.git
 cd libslax
 </pre>
+
+_BE AWARE_: The github repository does _not_ contain the files generated
+by "autoreconf", with the notable exception of the "m4" directory.
+Since these files (depcomp, configure, missing, install-sh, etc) are
+generated files, we keep them out of the source code repository.
+
+This means that if you download the a release distfile, these files
+will be ready and you'll just need to run "configure", but if you
+download the source code from svn, then you'll need to run
+"autoreconf" by hand.  This step is done for you by the "setup.sh"
+script, described in the next section.
 
 ### Building libslax
 
@@ -107,6 +126,12 @@ run the `configure` script.  Add any required options to the
 % ../configure
 </pre>
 
+Expect to see the `configure` script generate the following error:
+
+    /usr/bin/rm: cannot remove `libtoolT': No such file or directory
+
+This error is harmless and can be safely ignored.
+
 By default, libslax installs architecture-independent files, including
 extension library files, in the /usr/local directories. To specify an
 installation prefix other than /usr/local for all installation files,
@@ -119,6 +144,44 @@ and specify the location where the extension libraries will live.
 % cd build
 % ../configure [OPTION]... [VAR=VALUE]...
 </pre>
+
+If you want to use the regression tests from libxslt, add the
+"--with-libxslt-tests=DIR" to the configure command:
+
+    ../configure --with-libxslt-tests=~/work/libxslt-1.1.24
+
+The --enable-debug command turns on SLAX_DEBUG, but debugging
+is enabled even without it.  Use the "-d" option to "slaxproc"
+to get debug output.
+
+##### libslax configure Options
+
+The libslax-specific options are:
+
+```
+  --enable-warnings    Turn on compiler warnings
+  --enable-debug    Turn on debugging
+  --enable-readline    Enable support for GNU readline
+  --enable-libedit    Enable support for libedit (BSD readline)
+  --enable-printflike    Enable use of GCC __printflike attribute
+ 
+  --with-libxslt-tests=DIR    Include the libxslt tests
+  --with-libxml-prefix=PFX           Specify location of libxml config
+  --with-libxml-include-prefix=PFX   Specify location of libxml headers
+  --with-libxml-libs-prefix=PFX      Specify location of libxml libs
+  --with-libxml-src=DIR              For libxml thats not installed yet (sets all three ab
+ove)
+  --with-libxslt-prefix=PFX           Specify location of libxslt config
+  --with-libxslt-include-prefix=PFX   Specify location of libxslt headers
+  --with-libxslt-libs-prefix=PFX      Specify location of libxslt libs
+  --with-libxslt-src=DIR              For libxslt thats not installed yet (sets all three
+above)
+  --with-libcurl-prefix=PFX           Specify location of libcurl config
+  --with-extensions-dir=DIR           Specify location of extension libraries
+```
+
+If these packages (libxml2, libxslt, curl) are installed normally,
+then their options are not needed.
 
 #### Running the `make` command
 
@@ -166,6 +229,46 @@ slaxproc was compiled against libxml 20900, libxslt 10128 and libexslt 817
 libxslt 10128 was compiled against libxml 20900
 libexslt 817 was compiled against libxml 20900
 </pre>
+
+### Special note: xmlcatalog
+
+libxml2, libxslt, and libslax do not ship with the DTDs for XHTML,
+which can be a massive concern for performance, given that 130 million
+requests are made per day to www.w3.org to retrive them.  This is
+annoying and fairly silly.
+
+The fix is unfortunately not always simple.  For MacOSX, you need to
+install the "xhtml1" package from MacPorts, and then build you own
+catalog.
+
+    $ port install xhtml1
+
+When you are done, your /etc/xml/catalog file should look like this
+(see doc/catalog.xml):
+
+```
+<?xml version="1.0"?>
+<!DOCTYPE catalog PUBLIC "-//OASIS//DTD Entity Resolution XML Catalog V1.0//EN" "http://w
+ww.oasis-open.org/committees/entity/release/1.0/catalog.dtd">
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+
+    <public publicId="-//W3C//DTD XHTML 1.0 Strict//EN"
+            uri="file:///opt/local/share/xml/html/4/xhtml1-strict.dtd"/>
+ 
+    <public publicId="-//W3C//DTD XHTML 1.0 Transitional//EN"
+            uri="file:///opt/local/share/xml/html/4/xhtml1-transitional.dtd"/>
+ 
+    <system systemId="http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"
+            uri="file:///opt/local/share/xml/html/4/xhtml1-strict.dtd"/>
+ 
+    <system systemId="http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"
+            uri="file:///opt/local/share/xml/html/4/xhtml1-transitional.dtd"/>
+
+    <delegateURI uriStartString="http://www.w3.org/TR/xhtml1/DTD"
+            catalog="file://opt/local/share/xml/html/4"/>
+
+</catalog>
+```
 
 ### Additional Information
 
