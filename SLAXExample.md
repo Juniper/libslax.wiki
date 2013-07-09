@@ -1,4 +1,15 @@
-# Simple example (test-authors-04.slax)
+<!---
+# $Id$
+#
+# Copyright 2013, Juniper Networks, Inc.
+# All rights reserved.
+# This SOFTWARE is licensed under the LICENSE provided in the
+# ../Copyright file. By downloading, installing, copying, or otherwise
+# using the SOFTWARE, you agree to be bound by the terms of that
+# LICENSE.
+#-->
+
+## Simple example (test-authors-04.slax)
 
 Here is a simple example script along with the XSLT that it translates
 into.
