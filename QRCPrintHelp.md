@@ -1,4 +1,15 @@
-# SLAX Quick Reference Card
+<!---
+# $Id$
+#
+# Copyright 2013, Juniper Networks, Inc.
+# All rights reserved.
+# This SOFTWARE is licensed under the LICENSE provided in the
+# ../Copyright file. By downloading, installing, copying, or otherwise
+# using the SOFTWARE, you agree to be bound by the terms of that
+# LICENSE.
+#-->
+
+## SLAX Quick Reference Card
 
 The SLAX Quick Reference Card (available on the download page)
 contains reference information on the SLAX syntax, statements,
