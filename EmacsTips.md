@@ -1,3 +1,14 @@
+<!---
+# $Id$
+#
+# Copyright 2013, Juniper Networks, Inc.
+# All rights reserved.
+# This SOFTWARE is licensed under the LICENSE provided in the
+# ../Copyright file. By downloading, installing, copying, or otherwise
+# using the SOFTWARE, you agree to be bound by the terms of that
+# LICENSE.
+#-->
+
 ## Use "fly-mode" to give immediate indication of syntax errors
 
 flymake-mode will indicate errors in source files. It runs when a
