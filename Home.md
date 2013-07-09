@@ -51,7 +51,7 @@ The following information will be helpful for new SLAX users:
 
 - [Introduction to SLAX](https://github.com/Juniper/libslax/wiki/Intro)
 
-- [Complete documentation for the SLAX language](http://juniper.github.io/libslax/slax-manual.html)
+- [Documentation for the SLAX language](http://juniper.github.io/libslax/slax-manual.html)
 
 - [New Features in SLAX-1.1](https://github.com/Juniper/libslax/wiki/NewIn1-1)
 
