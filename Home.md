@@ -39,6 +39,24 @@ please consider using SLAX.
 
 ## News
 
+### 2013-07-09
+
+Consider it done: We are now moved over to github and are functioning
+well, but some blurriness remains.
+
+Check out our
+[source code](https://github.com/Juniper/libslax),
+[documentation](http://juniper.github.io/libslax/slax-manual.html),
+[wiki articles](https://github.com/Juniper/libslax/wiki), and
+[releases](https://github.com/Juniper/libslax/releases).  We're
+following the
+[nvie.com](http://nvie.com/posts/a-successful-git-branching-model/)
+branching model, so we're doing development under the `develop`
+branch, and will use `master` as a more stable build.
+
+If you see issues remaining, please raise them and I'll address them
+ASAP.
+
 ### 2013-06-28
 
 libslax is in the process of moving from googlecode to
@@ -56,6 +74,8 @@ The following information will be helpful for new SLAX users:
 - [New Features in SLAX-1.1](https://github.com/Juniper/libslax/wiki/NewIn1-1)
 
 - [Origins of SLAX](https://github.com/Juniper/libslax/wiki/Origins)
+
+- [List of releases](https://github.com/Juniper/libslax/releases)
 
 - [Building libslax](https://github.com/Juniper/libslax/wiki/Building)
 
