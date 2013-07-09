@@ -33,6 +33,7 @@
 
 - libslax Project
   - [The TODO List](https://github.com/Juniper/libslax/wiki/TODO)
+  - [Release Management](https://github.com/Juniper/libslax/wiki/Releases)
 
 - Internal Mechanics
   - [Dynamic Extension Libraries](https://github.com/Juniper/libslax/wiki/DynamicExtensionLibraries)
