@@ -52,9 +52,9 @@ release from the master.  This makes the release process:
   - drag-n-drop distfile into the release
 </pre>
 
-Simple, eh?  I've coded this into the script bin/release.sh, since
+Simple, eh?  I've coded this into the script bin/new-release, since
 it's become annoying long.  The script will walk you thru these
-steps, and "release.sh -d" will write this list on stdout, suitable
+steps, and "new-release -d" will write this list on stdout, suitable
 for adding to this file.  The script should be run the the "build"
 directory.
 
