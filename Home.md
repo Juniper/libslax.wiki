@@ -98,5 +98,5 @@ are available.
 
 - Build Status
 
-  - [![master](https://travis-ci.org/Juniper/libslax.png?branch=master)](https://travis-ci.org/Juniper/libslax?branch=master)
-  - [![develop](https://travis-ci.org/Juniper/libslax.png?branch=develop)](https://travis-ci.org/Juniper/libslax?branch=develop)
+  - Master Branch: [![master](https://travis-ci.org/Juniper/libslax.png?branch=master)](https://travis-ci.org/Juniper/libslax?branch=master)
+  - Develop Branch: [![develop](https://travis-ci.org/Juniper/libslax.png?branch=develop)](https://travis-ci.org/Juniper/libslax?branch=develop)
