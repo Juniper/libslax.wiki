@@ -95,3 +95,8 @@ are available.
 
 - See also the
 [List of Wiki Topics](https://github.com/Juniper/libslax/wiki/List).
+
+- Build Status
+
+[![master](https://travis-ci.org/Juniper/libslax.png?branch=master)](https://travis-ci.org/Juniper/libslax?branch=master)
+[![develop](https://travis-ci.org/Juniper/libslax.png?branch=develop)](https://travis-ci.org/Juniper/libslax?branch=develop)
