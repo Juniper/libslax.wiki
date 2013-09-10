@@ -1,6 +1,7 @@
 # Example: Convert decimal to hex
 
-{{{
+This example turn decimal number into hex strings.
+```
 version 1.1;
 
 match / {
@@ -30,7 +31,9 @@ template decimal-to-hex ($input = 0, $prefix = "0x") {
         expr $prefix _ "0";
     }
 }
+```
 
+```
 % slaxproc -g -E /tmp/hoo.slax
 <?xml version="1.0"?>
 <top>
@@ -41,4 +44,4 @@ template decimal-to-hex ($input = 0, $prefix = "0x") {
   <a2000>0x7d0</a2000>
   <a20000>0x4e20</a20000>
 </top>
-}}}
+```
