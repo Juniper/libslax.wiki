@@ -114,6 +114,10 @@ make test
 sudo make install
 </pre>
 
+In the following sections, I'll walk thru each of these steps with
+additional details and options, but the above directions should be all
+that's needed.
+
 #### Setting up the build
 
 [If you downloaded a distfile, you can skip this step.]
@@ -255,14 +259,21 @@ libexslt 817 was compiled against libxml 20900
 
 libxml2, libxslt, and libslax do not ship with the DTDs for XHTML,
 which can be a massive concern for performance, given that 130 million
-requests are made per day to www.w3.org to retrive them.  This is
+requests are made per day to www.w3.org to retrieve them.  This is
 annoying and fairly silly.
 
-The fix is unfortunately not always simple.  For MacOSX, you need to
-install the "xhtml1" package from MacPorts, and then build you own
-catalog.
+The fix is unfortunately not always simple.
+
+- For MacOSX, you need to install the "xhtml1" package from MacPorts,
+and then build you own catalog.
 
     $ port install xhtml1
+
+- For FreeBSD, the "xhtml-11" package is in the ports collection, and
+can be installed using the following commands:
+
+    $ cd /usr/ports/textproc/xhtml-11
+    $ sudo make installp
 
 When you are done, your /etc/xml/catalog file should look like this
 (see doc/catalog.xml):
