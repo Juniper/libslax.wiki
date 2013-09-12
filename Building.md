@@ -45,6 +45,16 @@ prerequisites.
  - libxslt-dev
  - libcurl-dev
 
+#### Prerequisites for MACOSX
+
+- Install xcode development package
+  - https://developer.apple.com/xcode/
+- Install MacPorts
+  - http://www.macports.org/install.php
+- Using MacPorts, install the rest of the prereqs:
+  - "port install gmake autoconf libxml2 libxslt curl"
+  - install either libedit or readline
+
 ### Retrieving the source code
 
 [Note: for Solaris users, the "tar" command lacks the "-z" flag,
