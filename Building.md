@@ -267,17 +267,17 @@ The fix is unfortunately not always simple.
 - For MacOSX, you need to install the "xhtml1" package from MacPorts,
 and then build you own catalog.
 
-```
-    % port install xhtml1
-```
+<pre>
+% port install xhtml1
+</pre>
 
 - For FreeBSD, the "xhtml-11" package is in the ports collection, and
 can be installed using the following commands:
 
-```
-    % cd /usr/ports/textproc/xhtml-11
-    % sudo make installp
-```
+<pre>
+% cd /usr/ports/textproc/xhtml-11
+% sudo make installp
+</pre>
 
 When you are done, your /etc/xml/catalog file should look like this
 (see doc/catalog.xml):
