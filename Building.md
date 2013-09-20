@@ -49,6 +49,13 @@ prerequisites.
 
 - Install xcode development package
   - https://developer.apple.com/xcode/
+  - You'll also need to download the command line tools
+
+Modern macosx includes versions of libxml2, libxslt, and libcurl
+sufficient that you don't need to install the macports versions.  But
+I install them anyway since macports tends to stay more current.  If
+this DIY appeals to you:
+
 - Install MacPorts
   - http://www.macports.org/install.php
 - Using MacPorts, install the rest of the prereqs:
