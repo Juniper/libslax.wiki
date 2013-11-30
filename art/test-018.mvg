@@ -1,0 +1,70 @@
+stroke-width 1
+font American-Typewriter-Bold
+font-size 14
+#text (1,0) -> D
+text 18,22  'D'
+#text (2,0) -> E
+text 29,22  'E'
+#text (3,0) -> V
+text 40,22  'V'
+#text (4,0) -> I
+text 51,22  'I'
+#text (5,0) -> C
+text 62,22  'C'
+#text (6,0) -> E
+text 73,22  'E'
+#text (12,0) -> L
+text 139,22  'L'
+#text (13,0) -> O
+text 150,22  'O'
+#text (14,0) -> C
+text 161,22  'C'
+#text (15,0) -> A
+text 172,22  'A'
+#text (16,0) -> L
+text 183,22  'L'
+#text (18,0) -> D
+text 205,22  'D'
+#text (19,0) -> H
+text 216,22  'H'
+#text (20,0) -> C
+text 227,22  'C'
+#text (21,0) -> P
+text 238,22  'P'
+#len 4, (3,1) s
+path 'M44,18 L 44,108'
+#text (14,1) -> S
+text 161,40  'S'
+#text (15,1) -> E
+text 172,40  'E'
+#text (16,1) -> R
+text 183,40  'R'
+#text (17,1) -> V
+text 194,40  'V'
+#text (18,1) -> E
+text 205,40  'E'
+#text (19,1) -> R
+text 216,40  'R'
+#len 3, (17,2) s
+path 'M198,36 L 198,108'
+#len 13, (4,3) e
+path 'M44,72 L 198,72'
+path 'M 198,72 l -13,-4  +4,+4  -4,+4  +13,-4 z'
+#text (6,4) -> <
+text 73,94  '<'
+#text (7,4) -> p
+text 84,94  'p'
+#text (8,4) -> u
+text 95,94  'u'
+#text (9,4) -> >
+text 106,94  '>'
+#text (10,4) -> .
+text 117,94  '.'
+#text (11,4) -> <
+text 128,94  '<'
+#text (12,4) -> e
+text 139,94  'e'
+#text (13,4) -> y
+text 150,94  'y'
+#text (14,4) -> >
+text 161,94  '>'
