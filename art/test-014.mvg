@@ -1,0 +1,396 @@
+stroke-width 1
+font American-Typewriter-Bold
+font-size 14
+#text (1,0) -> D
+text 18,22  'D'
+#text (2,0) -> E
+text 29,22  'E'
+#text (3,0) -> V
+text 40,22  'V'
+#text (4,0) -> I
+text 51,22  'I'
+#text (5,0) -> C
+text 62,22  'C'
+#text (6,0) -> E
+text 73,22  'E'
+#text (12,0) -> L
+text 139,22  'L'
+#text (13,0) -> O
+text 150,22  'O'
+#text (14,0) -> C
+text 161,22  'C'
+#text (15,0) -> A
+text 172,22  'A'
+#text (16,0) -> L
+text 183,22  'L'
+#text (18,0) -> D
+text 205,22  'D'
+#text (19,0) -> H
+text 216,22  'H'
+#text (20,0) -> C
+text 227,22  'C'
+#text (21,0) -> P
+text 238,22  'P'
+#text (32,0) -> L
+text 359,22  'L'
+#text (33,0) -> O
+text 370,22  'O'
+#text (34,0) -> C
+text 381,22  'C'
+#text (35,0) -> A
+text 392,22  'A'
+#text (36,0) -> L
+text 403,22  'L'
+#text (38,0) -> D
+text 425,22  'D'
+#text (39,0) -> N
+text 436,22  'N'
+#text (40,0) -> S
+text 447,22  'S'
+#text (46,0) -> V
+text 513,22  'V'
+#text (47,0) -> E
+text 524,22  'E'
+#text (48,0) -> N
+text 535,22  'N'
+#text (49,0) -> D
+text 546,22  'D'
+#text (50,0) -> O
+text 557,22  'O'
+#text (51,0) -> R
+text 568,22  'R'
+#text (52,0) -> '
+text 579,22  '\''
+#text (53,0) -> S
+text 590,22  'S'
+#text (55,0) -> D
+text 612,22  'D'
+#text (56,0) -> N
+text 623,22  'N'
+#text (57,0) -> S
+text 634,22  'S'
+#text (65,0) -> N
+text 722,22  'N'
+#text (66,0) -> M
+text 733,22  'M'
+#text (67,0) -> S
+text 744,22  'S'
+#len 20, (3,1) s
+path 'M44,18 L 44,396'
+#text (14,1) -> S
+text 161,40  'S'
+#text (15,1) -> E
+text 172,40  'E'
+#text (16,1) -> R
+text 183,40  'R'
+#text (17,1) -> V
+text 194,40  'V'
+#text (18,1) -> E
+text 205,40  'E'
+#text (19,1) -> R
+text 216,40  'R'
+#text (33,1) -> S
+text 370,40  'S'
+#text (34,1) -> E
+text 381,40  'E'
+#text (35,1) -> R
+text 392,40  'R'
+#text (36,1) -> V
+text 403,40  'V'
+#text (37,1) -> E
+text 414,40  'E'
+#text (38,1) -> R
+text 425,40  'R'
+#text (45,1) -> S
+text 502,40  'S'
+#text (46,1) -> E
+text 513,40  'E'
+#text (47,1) -> R
+text 524,40  'R'
+#text (48,1) -> V
+text 535,40  'V'
+#text (49,1) -> E
+text 546,40  'E'
+#text (50,1) -> R
+text 557,40  'R'
+#text (52,1) -> (
+text 579,40  '('
+#text (53,1) -> D
+text 590,40  'D'
+#text (54,1) -> N
+text 601,40  'N'
+#text (55,1) -> S
+text 612,40  'S'
+#text (56,1) -> S
+text 623,40  'S'
+#text (57,1) -> E
+text 634,40  'E'
+#text (58,1) -> C
+text 645,40  'C'
+#text (59,1) -> )
+text 656,40  ')'
+#len 20, (66,1) s
+path 'M737,36 L 737,396'
+#len 4, (17,2) s
+path 'M198,36 L 198,126'
+#len 8, (36,2) s
+path 'M407,36 L 407,198'
+#len 16, (51,2) s
+path 'M572,54 L 572,342'
+#len 13, (4,3) e
+path 'M44,72 L 198,72'
+path 'M 198,72 l -13,-4  +4,+4  -4,+4  +13,-4 z'
+#text (5,4) -> L
+text 62,94  'L'
+#text (6,4) -> e
+text 73,94  'e'
+#text (7,4) -> a
+text 84,94  'a'
+#text (8,4) -> s
+text 95,94  's'
+#text (9,4) -> e
+text 106,94  'e'
+#text (11,4) -> I
+text 128,94  'I'
+#text (12,4) -> P
+text 139,94  'P'
+#len 32, (4,6) e
+path 'M44,126 L 407,126'
+path 'M 407,126 l -13,-4  +4,+4  -4,+4  +13,-4 z'
+#text (5,7) -> L
+text 62,148  'L'
+#text (6,7) -> o
+text 73,148  'o'
+#text (7,7) -> o
+text 84,148  'o'
+#text (8,7) -> k
+text 95,148  'k'
+#text (9,7) -> u
+text 106,148  'u'
+#text (10,7) -> p
+text 117,148  'p'
+#text (12,7) -> v
+text 139,148  'v'
+#text (13,7) -> e
+text 150,148  'e'
+#text (14,7) -> n
+text 161,148  'n'
+#text (15,7) -> d
+text 172,148  'd'
+#text (16,7) -> o
+text 183,148  'o'
+#text (17,7) -> r
+text 194,148  'r'
+#text (18,7) -> '
+text 205,148  '\''
+#text (19,7) -> s
+text 216,148  's'
+#text (21,7) -> D
+text 238,148  'D'
+#text (22,7) -> N
+text 249,148  'N'
+#text (23,7) -> S
+text 260,148  'S'
+#text (25,7) -> s
+text 282,148  's'
+#text (26,7) -> e
+text 293,148  'e'
+#text (27,7) -> r
+text 304,148  'r'
+#text (28,7) -> v
+text 315,148  'v'
+#text (29,7) -> e
+text 326,148  'e'
+#text (30,7) -> r
+text 337,148  'r'
+#len 2, (17,8) s
+path 'M198,162 L 198,198'
+#len 47, (4,10) e
+path 'M44,198 L 572,198'
+path 'M 572,198 l -13,-4  +4,+4  -4,+4  +13,-4 z'
+#text (5,11) -> L
+text 62,220  'L'
+#text (6,11) -> o
+text 73,220  'o'
+#text (7,11) -> o
+text 84,220  'o'
+#text (8,11) -> k
+text 95,220  'k'
+#text (9,11) -> u
+text 106,220  'u'
+#text (10,11) -> p
+text 117,220  'p'
+#text (12,11) -> <
+text 139,220  '<'
+#text (13,11) -> s
+text 150,220  's'
+#text (14,11) -> h
+text 161,220  'h'
+#text (15,11) -> a
+text 172,220  'a'
+#text (16,11) -> 1
+text 183,220  '1'
+#text (17,11) -> -
+text 194,220  '-'
+#text (18,11) -> o
+text 205,220  'o'
+#text (19,11) -> f
+text 216,220  'f'
+#text (20,11) -> -
+text 227,220  '-'
+#text (21,11) -> d
+text 238,220  'd'
+#text (22,11) -> e
+text 249,220  'e'
+#text (23,11) -> v
+text 260,220  'v'
+#text (24,11) -> i
+text 271,220  'i'
+#text (25,11) -> c
+text 282,220  'c'
+#text (26,11) -> e
+text 293,220  'e'
+#text (27,11) -> -
+text 304,220  '-'
+#text (28,11) -> p
+text 315,220  'p'
+#text (29,11) -> u
+text 326,220  'u'
+#text (30,11) -> b
+text 337,220  'b'
+#text (31,11) -> -
+text 348,220  '-'
+#text (32,11) -> k
+text 359,220  'k'
+#text (33,11) -> e
+text 370,220  'e'
+#text (34,11) -> y
+text 381,220  'y'
+#text (35,11) -> >
+text 392,220  '>'
+#text (36,11) -> .
+text 403,220  '.'
+#text (37,11) -> <
+text 414,220  '<'
+#text (38,11) -> v
+text 425,220  'v'
+#text (39,11) -> e
+text 436,220  'e'
+#text (40,11) -> n
+text 447,220  'n'
+#text (41,11) -> d
+text 458,220  'd'
+#text (42,11) -> o
+text 469,220  'o'
+#text (43,11) -> r
+text 480,220  'r'
+#text (44,11) -> -
+text 491,220  '-'
+#text (45,11) -> z
+text 502,220  'z'
+#text (46,11) -> o
+text 513,220  'o'
+#text (47,11) -> n
+text 524,220  'n'
+#text (48,11) -> e
+text 535,220  'e'
+#text (49,11) -> >
+text 546,220  '>'
+#len 2, (17,12) s
+path 'M198,216 L 198,270'
+#len 6, (36,12) s
+path 'M407,234 L 407,342'
+#len 32, (4,14) e
+path 'M44,270 L 407,270'
+path 'M 407,270 l -13,-4  +4,+4  -4,+4  +13,-4 z'
+#text (5,15) -> L
+text 62,292  'L'
+#text (6,15) -> o
+text 73,292  'o'
+#text (7,15) -> o
+text 84,292  'o'
+#text (8,15) -> k
+text 95,292  'k'
+#text (9,15) -> u
+text 106,292  'u'
+#text (10,15) -> p
+text 117,292  'p'
+#text (12,15) -> N
+text 139,292  'N'
+#text (13,15) -> M
+text 150,292  'M'
+#text (14,15) -> S
+text 161,292  'S'
+#text (16,15) -> I
+text 183,292  'I'
+#text (17,15) -> P
+text 194,292  'P'
+#text (19,15) -> a
+text 216,292  'a'
+#text (20,15) -> d
+text 227,292  'd'
+#text (21,15) -> d
+text 238,292  'd'
+#text (22,15) -> r
+text 249,292  'r'
+#text (23,15) -> e
+text 260,292  'e'
+#text (24,15) -> s
+text 271,292  's'
+#text (25,15) -> s
+text 282,292  's'
+#len 2, (17,16) s
+path 'M198,306 L 198,342'
+#len 62, (4,18) e
+path 'M44,342 L 737,342'
+path 'M 737,342 l -13,-4  +4,+4  -4,+4  +13,-4 z'
+#text (5,19) -> R
+text 62,364  'R'
+#text (6,19) -> e
+text 73,364  'e'
+#text (7,19) -> v
+text 84,364  'v'
+#text (8,19) -> e
+text 95,364  'e'
+#text (9,19) -> r
+text 106,364  'r'
+#text (10,19) -> s
+text 117,364  's'
+#text (11,19) -> e
+text 128,364  'e'
+#text (13,19) -> S
+text 150,364  'S'
+#text (14,19) -> S
+text 161,364  'S'
+#text (15,19) -> H
+text 172,364  'H'
+#text (17,19) -> o
+text 194,364  'o'
+#text (18,19) -> r
+text 205,364  'r'
+#text (20,19) -> R
+text 227,364  'R'
+#text (21,19) -> e
+text 238,364  'e'
+#text (22,19) -> v
+text 249,364  'v'
+#text (23,19) -> e
+text 260,364  'e'
+#text (24,19) -> r
+text 271,364  'r'
+#text (25,19) -> s
+text 282,364  's'
+#text (26,19) -> e
+text 293,364  'e'
+#text (28,19) -> T
+text 315,364  'T'
+#text (29,19) -> L
+text 326,364  'L'
+#text (30,19) -> S
+text 337,364  'S'
+#len 2, (36,19) s
+path 'M407,342 L 407,396'
+#len 2, (51,19) s
+path 'M572,342 L 572,396'
+#len 1, (17,20) s
+path 'M198,378 L 198,396'
