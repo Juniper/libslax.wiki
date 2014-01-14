@@ -60,6 +60,26 @@ this DIY appeals to you:
   - "port install gmake autoconf libxml2 libxslt curl"
   - install either libedit or readline
 
+#### URLs for DIY
+
+libslax depends on the following software packages:
+
+- libxml2
+  - home: http://www.xmlsoft.org/index.html
+  - download information: http://www.xmlsoft.org/downloads.html
+
+- libxslt
+  - home: http://xmlsoft.org/XSLT/
+  - download information: http://xmlsoft.org/XSLT/downloads.html
+
+- libcurl (optional)
+  - home: http://curl.haxx.se/libcurl/
+  - download information: http://curl.haxx.se/download.html
+
+- libedit (optional)
+  - note: libreadline can also be used optionally
+  - home: http://www.thrysoee.dk/editline/
+
 ### Retrieving the source code
 
 [Note: for Solaris users, the "tar" command lacks the "-z" flag,
