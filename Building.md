@@ -41,7 +41,8 @@ prerequisites.
 - Install the following packages:
  - libxml2-dev
  - libxslt-dev
- - libcurl-dev
+ - libcurl-dev (for UB14: libcurl4-openssl-dev)
+ - bison
 
 #### Prerequisites for MACOSX
 
