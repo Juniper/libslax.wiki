@@ -43,6 +43,8 @@ prerequisites.
  - libxslt-dev
  - libcurl-dev (for UB14: libcurl4-openssl-dev)
  - bison
+ - autoconf
+ - libtool
 
 #### Prerequisites for MACOSX
 
